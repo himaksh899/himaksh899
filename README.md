@@ -1,8 +1,6 @@
+![Himaksh Yadav — Java Backend Developer](banner.png)
+
 <div align="center">
-
-# Himaksh Yadav
-
-### Java Backend Developer
 
 Building secure REST APIs with Java and Spring Boot — Java is the sun, everything else orbits it.
 
